@@ -29,11 +29,18 @@ acmdl: https://dl.acm.org/conference/comped/proceedings
 
 next-conference:
 - title: CompEd 2027
-  dates: "October 2027"
-  start-date: 2027-10-23
-  location: São Paolo, Brazil
+  dates: "28 September-2 October 2027"
+  start-date: 2027-09-28
+  location: "São Paulo, Brazil"
 
 conferences:
+- title: CompEd 2027
+  year: 2027
+  start-date: 2025-10-23
+  dates: "28 September-2 October 2027"
+  location: "São Paulo, Brazil"
+  website: https://comped.acm.org/2027
+
 - title: CompEd 2025
   year: 2025
   start-date: 2025-10-23

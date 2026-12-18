@@ -62,7 +62,7 @@ For further information about see the [ITiCSE FAQ](https://iticse.acm.org/faq/) 
 
 Prospective ITiCSE Conference Committee members are expected to have previous ITiCSE involvement including previous conference attendance. Working group participation and previous conference organizing experience are, while not strictly required, highly recommended.
 
-If interested, apply to be a member of the conference committee by filling out [**this form**](https://docs.google.com/forms/d/e/1FAIpQLSfskKUSpxSeUQxXvbEi-Q7L0St8_w04U0HhoZJcyT03WeeXGA/viewform).
+If interested, apply to be a member of the conference committee by filling out [**this form**](https://docs.google.com/forms/d/e/1FAIpQLScSdtaA9A1Y5hN8A9qYGqWXRKseLb_uVEDwe95Vswc1WCzaDw/viewform?usp=header).
 See the ITICSE section on Policies (above) for details on responsibilities for the different positions.
 Also feel free to consult the [ITiCSE FAQ](https://iticse.acm.org/faq/) for additional information about the conference.
 

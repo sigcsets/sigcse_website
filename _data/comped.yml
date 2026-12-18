@@ -32,6 +32,7 @@ next-conference:
   dates: "28 September-2 October 2027"
   start-date: 2027-09-28
   location: "São Paulo, Brazil"
+  website: https://comped.acm.org/2027
 
 conferences:
 - title: CompEd 2027

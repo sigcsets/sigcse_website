@@ -7,6 +7,15 @@ minutes:
     year: "2025 to 2028 Board"
     folder: "BoardMinutes/2025-2028/"
     approved:
+      - description: "Minutes of the SIGCSE Board Meeting November 3, 2026"
+        date: 2026-11-03
+
+      - description: "Minutes of the SIGCSE Board Meeting October 6, 2026"
+        date: 2026-10-06
+
+      - description: "Minutes of the SIGCSE Board Retreat September 7-8, 2026"
+        date: 2026-09-07
+
       - description: "Minutes of the SIGCSE Board Meeting July 29, 2026"
         date: 2026-07-29
 
